@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#b4b7c4,#a093ad);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:30px;
+}
+
+.container{
+    width:700px;
+    background:#fff;
+    border-radius:15px;
+    padding:35px;
+    box-shadow:0 10px 30px rgba(170, 161, 161, 0.2);
+}
+
+.banner{
+    text-align:center;
+    margin-bottom:25px;
+}
+
+.banner h1{
+    color:#333;
+    margin-bottom:10px;
+}
+
+.banner p{
+    color:#666;
+}
+
+h2{
+    color:#444;
+    margin:20px 0 10px;
+}
+
+input,
+select,
+textarea{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:15px;
+}
+
+textarea{
+    resize:none;
+    height:90px;
+}
+
+input:focus,
+select:focus,
+textarea:focus{
+    outline:none;
+    border-color:#68696d;
+}
+
+.checkbox{
+    display:flex;
+    gap:10px;
+    margin:15px 0;
+}
+
+.checkbox input{
+    width:auto;
+}
+
+button{
+    width:100%;
+    padding:14px;
+    border:none;
+    border-radius:8px;
+    background:#4e505a;
+    color:white;
+    font-size:17px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:#686c86;
+}
+
+#message{
+    text-align:center;
+    margin-top:15px;
+    font-weight:bold;
+    color:rgb(58, 63, 58);
+}
+
+@media(max-width:768px){
+    .container{
+        width:100%;
+    }
+}
